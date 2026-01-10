@@ -8,4 +8,4 @@ If you want to throw a catchable form of the item (want to pass it to a friend a
 
 There is also a "Crouch Behavior" option. This has can be NORMAL or INVERTED. By default, it is NORMAL. What this means is that the throwable projectiles will work with regular throws but if the player is crouched, throws will throw it in its "generic" form like throwing regular blocks or food, etc. This allows you to primarily use the item as intended, immersively throwing it, but then if you want to pass it to a friend or toss it into your lava bin, just switch to crouched mode and throw the item, with the place/use keybind still working to throw the whole stack. If on INVERTED mode, it is the opposite. Throwing normally will throw the generic projectile, while crouching will allow you to throw the projectile with it's effects. 
 
-<img width="1920" height="1440" alt="Screenshot_20260110_170721" src="https://github.com/user-attachments/assets/80e5b410-7e84-4d26-b628-c0fcea031636" />
+<img width="960" height="720" alt="Screenshot_20260110_170721" src="https://github.com/user-attachments/assets/80e5b410-7e84-4d26-b628-c0fcea031636" />
