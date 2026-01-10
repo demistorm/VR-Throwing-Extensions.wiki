@@ -40,3 +40,16 @@ There is also a "Crouch Behavior" option. This has can be NORMAL or INVERTED. By
 ---
 
 <img width="960" height="720" alt="Screenshot_20260110_170721" src="https://github.com/user-attachments/assets/80e5b410-7e84-4d26-b628-c0fcea031636" />
+
+---
+
+# Placing Blocks
+It is off by default, but enabling the "Place Blocks on Throw" setting allows players to, well, throw blocks and if they hit another block, place them. This works for any kind of placeable block, be it a painting, door, crafting table, or dirt. It also honors directional blocks like wood. 
+
+The "Only Place Lights" option restricts placing blocks to only torches and lanterns. This provides a fun way to light up a cave without making it a royal pain just handing some cobblestone to your buddy. 
+
+The Crouch Behavior option works the same as with Throwable Projectiles but here however it defaults to INVERTED. That means that to place blocks on throw, the player must be crouched (either physically crouching or in crouch-mode via Vivecraft). It can become the default throw behavior by switching to NORMAL which means the player would need to crouch to throw the item in its generic form.
+
+---
+
+<img width="960" height="720" alt="Screenshot_20260110_173759" src="https://github.com/user-attachments/assets/bf8c3a53-9698-444b-893a-f5f0c66684ce" />
