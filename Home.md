@@ -14,7 +14,7 @@ How to catch and throw!
 
 **Throwing**: Simply hold your attack/destroy keybind, make a throwing motion, and release! Hold your place/use keybind at the same time to throw the whole stack.
 
-**Catching**: To catch a thrown item (or stack of items), reach towards it with an empty hand and simply hold your attack/destroy keybind. Like an opposite throw! In Multiplayer, other players can catch items too! Catching works for all thrown items except for [Throwable Projectiles](https://github.com/demistorm/VR-Throwing-Extensions/wiki#throwable-projectiles) and [lit TNT](https://github.com/demistorm/VR-Throwing-Extensions/wiki#throwable-tnt)
+**Catching**: To catch a thrown item (or stack of items), reach towards it with an empty hand and simply hold your attack/destroy keybind. Like an opposite throw! In Multiplayer, other players can catch items too! Catching works for all thrown items except for [Throwable Projectiles](https://github.com/demistorm/VR-Throwing-Extensions/wiki#throwable-projectiles) and [TNT](https://github.com/demistorm/VR-Throwing-Extensions/wiki#throwable-tnt).
 
 ---
 
