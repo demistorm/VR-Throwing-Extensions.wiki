@@ -46,16 +46,21 @@ Keep in mind, it isn't just items like snowballs and ender pearls that work with
 
 If you want to throw a catchable form of the item (want to pass it to a friend as an example) without its effects, hold the place/use keybind while throwing it and it will throw as a "generic" projectile in its item form. 
 
+---
+
 There is also a "Crouch Behavior" option. This has can be NORMAL or INVERTED. By default, it is NORMAL. What this means is that the throwable projectiles will work with regular throws but if the player is crouched, throws will throw it in its "generic" form like throwing regular blocks or food, etc. This allows you to primarily use the item as intended, immersively throwing it, but then if you want to pass it to a friend or toss it into your lava bin, just switch to crouched mode and throw the item, with the place/use keybind still working to throw the whole stack. If on INVERTED mode, it is the opposite. Throwing normally will throw the generic projectile, while crouching will allow you to throw the projectile with it's effects. 
 
 Important Note: **All of the default throwable projectiles in the config are disabled by default when ImmersiveMC is present. It is recommended to read that section at the end of this wiki for more info.**
 
 ---
 
-<img width="960" height="720" alt="Screenshot_20260110_170721" src="https://github.com/user-attachments/assets/80e5b410-7e84-4d26-b628-c0fcea031636" />
+<p style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/80e5b410-7e84-4d26-b628-c0fcea031636" width="90%" />
+</p>
 
 <p style="text-align: center;">
-  <img src="" width="50%" />
+  <img src="https://github.com/user-attachments/assets/1b00d9f3-a3a0-4028-9289-2f6ec1d01a22" width="49%" />
+  <img src="https://github.com/user-attachments/assets/97a54f1b-8b6f-4817-9704-1f69e7b1ce7e" width="49%" />
 </p>
 
 ---
@@ -69,7 +74,12 @@ The Crouch Behavior option works the same as with Throwable Projectiles but here
 
 ---
 
-<img width="960" height="720" alt="Screenshot_20260110_173759" src="https://github.com/user-attachments/assets/bf8c3a53-9698-444b-893a-f5f0c66684ce" />
+<img width="90%" height="90%" alt="Screenshot_20260110_173759" src="https://github.com/user-attachments/assets/bf8c3a53-9698-444b-893a-f5f0c66684ce" />
+
+<p style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/eaa8ce5b-b1e9-483c-b150-071c959fca7d" width="49%" />
+  <img src="https://github.com/user-attachments/assets/9aa9dafc-1c87-4667-b0e1-3c34b556a79b" width="49%" />
+</p>
 
 ---
 
@@ -82,6 +92,11 @@ Various smaller features of the mod.
 TNT can be thrown like grenades! With flint and steel in the offhand, TNT in the main hand, simply swipe the TNT with the flint and steel while holding the throw keybind like a regular throw. It will light and the TNT smoke will fade from black to red to orange to white. This process takes 5 seconds and once it reaches white, it will explode. *Yes, even in your hand.* You have been warned.
 
 Throwing the TNT will continue the same countdown from when it was held, so depending on your goals, timing is key. Remember, white means boom.
+
+<p style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/091a554f-5541-4136-9a8d-32eea3340fbf" width="49%" />
+  <img src="https://github.com/user-attachments/assets/1811c1e2-bcbe-44b4-b34a-831b69ad6b22" width="49%" />
+</p>
 
 ---
 
