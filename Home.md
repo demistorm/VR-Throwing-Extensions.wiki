@@ -54,11 +54,11 @@ Important Note: **All of the default throwable projectiles in the config are dis
 
 ---
 
-<p style="text-align: center;">
+<p align="center">
   <img src="https://github.com/user-attachments/assets/80e5b410-7e84-4d26-b628-c0fcea031636" width="90%" />
 </p>
 
-<p style="text-align: center;">
+<p align="center">
   <img src="https://github.com/user-attachments/assets/1b00d9f3-a3a0-4028-9289-2f6ec1d01a22" width="49%" />
   <img src="https://github.com/user-attachments/assets/97a54f1b-8b6f-4817-9704-1f69e7b1ce7e" width="49%" />
 </p>
@@ -74,9 +74,11 @@ The Crouch Behavior option works the same as with Throwable Projectiles but here
 
 ---
 
-<img width="90%" height="90%" alt="Screenshot_20260110_173759" src="https://github.com/user-attachments/assets/bf8c3a53-9698-444b-893a-f5f0c66684ce" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/bf8c3a53-9698-444b-893a-f5f0c66684ce" width="90%" />
+</p>
 
-<p style="text-align: center;">
+<p align="center">
   <img src="https://github.com/user-attachments/assets/eaa8ce5b-b1e9-483c-b150-071c959fca7d" width="49%" />
   <img src="https://github.com/user-attachments/assets/9aa9dafc-1c87-4667-b0e1-3c34b556a79b" width="49%" />
 </p>
@@ -93,7 +95,7 @@ TNT can be thrown like grenades! With flint and steel in the offhand, TNT in the
 
 Throwing the TNT will continue the same countdown from when it was held, so depending on your goals, timing is key. Remember, white means boom.
 
-<p style="text-align: center;">
+<p align="center">
   <img src="https://github.com/user-attachments/assets/091a554f-5541-4136-9a8d-32eea3340fbf" width="49%" />
   <img src="https://github.com/user-attachments/assets/1811c1e2-bcbe-44b4-b34a-831b69ad6b22" width="49%" />
 </p>
