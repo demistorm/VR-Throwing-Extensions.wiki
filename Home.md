@@ -61,5 +61,5 @@ Various smaller features of the mod.
 
 ---
 
-### Throwable TNT
+## Throwable TNT
 TNT can be thrown like grenades! With flint and steel in the offhand, TNT in the main hand, simply swipe the TNT with the flint and steel while holding the throw keybind like a regular throw. It will light and the smoke will fade from black to red to orange to white. This process takes 5 seconds and once it reaches white, it will explode. 
