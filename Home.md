@@ -9,6 +9,15 @@ Any questions after reading? [Discord](https://discord.gg/7uttzPbTGq)
 
 ---
 
+# Basic Usage
+How to catch and throw!
+
+**Throwing**: Simply hold your attack/destroy keybind, make a throwing motion, and release! Hold your place/use keybind at the same time to throw the whole stack.
+
+**Catching**: To catch a thrown item (or stack of items), reach towards it with an empty hand and simply hold your attack/destroy keybind. Like an opposite throw! In Multiplayer, other players can catch items too! Catching works for all thrown items except for Throwable Projectiles (see below)
+
+---
+
 # Weapon Effects
 Weapons or tools (that deal more than 1 damage) can be thrown with VTE and will deal their full weapon damage + enchantments. This can be a fun and effective form of mid-range combat. 
 
@@ -25,7 +34,9 @@ There are multiple Weapon Effect options. I will outline each here.
 ---
 
 # Throwable Projectiles
-Throwable Projectiles are defined in this mod as items that when used, spawn a projectile. They are throwable when they are added to the Throwable Projectiles config (projectile-items.json). There is an interactive menu in the mod settings that allows adding items too, either vanilla or modded. **Make sure to enter the right item_id or it will not work.** You can use the command **/itemID** to get an item's id in-game. Alternatively, you can use **/addProjectileItemID** to directly add a held item to the list. 
+Throwable Projectiles (enabled by default) are defined in this mod as items that when used, spawn a projectile. They are throwable when they are added to the Throwable Projectiles config (projectile-items.json). There is an interactive menu in the mod settings that allows adding items too, either vanilla or modded. **Make sure to enter the right item_id or it will not work.** You can use the command **/itemID** to get an item's id in-game. Alternatively, you can use **/addProjectileItemID** to directly add a held item to the list. 
+
+Throwing an enabled "throwable projectile" will spawn the vanilla/modded projectile entity with the same position and velocity as if you are throwing any other VTE projectile. This allows you to use projectiles in an incredibly immersive way with all of the features of the mod (Aim Assist for instance)! 
 
 ---
 
@@ -36,6 +47,8 @@ Keep in mind, it isn't just items like snowballs and ender pearls that work with
 If you want to throw a catchable form of the item (want to pass it to a friend as an example) without its effects, hold the place/use keybind while throwing it and it will throw as a "generic" projectile in its item form. 
 
 There is also a "Crouch Behavior" option. This has can be NORMAL or INVERTED. By default, it is NORMAL. What this means is that the throwable projectiles will work with regular throws but if the player is crouched, throws will throw it in its "generic" form like throwing regular blocks or food, etc. This allows you to primarily use the item as intended, immersively throwing it, but then if you want to pass it to a friend or toss it into your lava bin, just switch to crouched mode and throw the item, with the place/use keybind still working to throw the whole stack. If on INVERTED mode, it is the opposite. Throwing normally will throw the generic projectile, while crouching will allow you to throw the projectile with it's effects. 
+
+Important Note: **All of the default throwable projectiles in the config are disabled by default when ImmersiveMC is present. It is recommended to read that section at the end of this wiki for more info**
 
 ---
 
