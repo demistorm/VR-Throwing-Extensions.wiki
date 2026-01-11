@@ -54,6 +54,10 @@ Important Note: **All of the default throwable projectiles in the config are dis
 
 <img width="960" height="720" alt="Screenshot_20260110_170721" src="https://github.com/user-attachments/assets/80e5b410-7e84-4d26-b628-c0fcea031636" />
 
+<p style="text-align: center;">
+  <img src="" width="50%" />
+</p>
+
 ---
 
 # Placing Blocks
