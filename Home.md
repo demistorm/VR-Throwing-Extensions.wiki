@@ -77,3 +77,12 @@ Aim Assist uses an entity prioritization system. This does mean that sometimes t
 
 ---
 
+## Blood Particles
+Blood particles (on by default) simply add more immersion and an easy way to tell when a mob has a weapon embedded in them. It has it's own config because it is purely clientside, the server has no say whether you see these particles or not. They can be disabled for anyone that doesn't think blood belongs in Minecraft, all other effects will continue working all the same.
+
+---
+
+## ImmersiveMC Compatibility
+By default, all vanilla projectiles that are "thrown" (splash potions, ender pearls, snowballs, etc) are ignored by the mod, since otherwise it conflicts with ImmersiveMC's vanilla projectile throwing system. Toggling off "ImmersiveMC Throwables" in the Compat Toggles screen under Extras... without disabling the throwing immersive in ImmersiveMC's settings will cause some very strange behaviors. When the toggle is set to "OFF", all projectiles listed in the Throwable Projectiles menu will be enabled, even if previously they were disabled from the ImmersiveMC compatibility. For the best throwing experience, I recommend disabling ImmersiveMC's throwing immersive and turning off the compatibility in the Mod Compat settings. This allows the rest of the mod's features to work even for those items, being able to choose whether to "use" the item or to throw the item form of it for your lava bin or your friend falling into the void. 
+
+**While I recommend using my mod's throwing system over ImmersiveMC's, an inherent issue/feature of VTE's system is that it is purposely made to be generic to accompany all kinds of vanilla and modded projectiles. Whereas ImmersiveMC is able to tailor the throwing system for each item separately. However in practice, the only projectile I have issues with is the trident because of it's charging mechanism. If this is important to you, I recommend using ImmersiveMC's throwing system.**
