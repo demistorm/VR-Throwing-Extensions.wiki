@@ -53,3 +53,13 @@ The Crouch Behavior option works the same as with Throwable Projectiles but here
 ---
 
 <img width="960" height="720" alt="Screenshot_20260110_173759" src="https://github.com/user-attachments/assets/bf8c3a53-9698-444b-893a-f5f0c66684ce" />
+
+---
+
+# Extras
+Various smaller features of the mod.
+
+---
+
+### Throwable TNT
+TNT can be thrown like grenades! With flint and steel in the offhand, TNT in the main hand, simply swipe the TNT with the flint and steel while holding the throw keybind like a regular throw. It will light and the smoke will fade from black to red to orange to white. This process takes 5 seconds and once it reaches white, it will explode. 
