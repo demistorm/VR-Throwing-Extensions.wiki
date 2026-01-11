@@ -62,4 +62,18 @@ Various smaller features of the mod.
 ---
 
 ## Throwable TNT
-TNT can be thrown like grenades! With flint and steel in the offhand, TNT in the main hand, simply swipe the TNT with the flint and steel while holding the throw keybind like a regular throw. It will light and the smoke will fade from black to red to orange to white. This process takes 5 seconds and once it reaches white, it will explode. 
+TNT can be thrown like grenades! With flint and steel in the offhand, TNT in the main hand, simply swipe the TNT with the flint and steel while holding the throw keybind like a regular throw. It will light and the TNT smoke will fade from black to red to orange to white. This process takes 5 seconds and once it reaches white, it will explode. *Yes, even in your hand.* You have been warned.
+
+Throwing the TNT will continue the same countdown from when it was held, so depending on your goals, timing is key. Remember, white means boom.
+
+---
+
+## Aim Assist
+Aim Assist (enabled by default) does exactly what it sounds like. Takes throws from wow I can't throw to wow, look at me! Just kidding, but it does help. There's a couple helpful things to know about Aim Assist in this mod. First, some technicals. The max distance it checks for entities is **25 blocks**. Anything further than that is probably luck anyways. Another thing to note is that **aim assist works in a 35° angle** from the direction of the throw. Sometimes if it is at the edge of that window it can feel a little forced, but trust me when I tell you, it helps when you need it. 
+
+When enabled, aim assist is used on every throw made. So it assists with throwing items, weapons, throwable projectiles, every throw. Raw VR throwing is never consistent, especially with inside out tracking like the Rifts, Quests and Frames of the world. Since humans are amazing, it is still possible to get pretty good at it but I highly recommend leaving this setting on for a less frustrating experience. 
+
+Aim Assist uses an entity prioritization system. This does mean that sometimes the system picks a different entity than the one you meant to hit but the idea is to save your buddy the pain of getting a netherite axe to the face when a creeper is about to blow up next to them. Now it is a fairly complex priority system but moral of the story: Aim assist calculates a score for each entity within range based on trajectory, distance, and angle trying to figure out which one you most likely meant to hit. Then it multiplies that score by a value depending on the type of entity. The priority list goes **Hostile Mobs -> Neutral Mobs -> Players** So given a group of three entities, a zombie, a sheep, and a player, if they are all right next to each other, the system will target the zombie. If just a sheep and a player, it will target the sheep. However, if the player is a little closer and more in-line with the direction of the throw, it is very likely that the system will choose the player. Hope that all makes sense.
+
+---
+
