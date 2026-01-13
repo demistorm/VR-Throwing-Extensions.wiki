@@ -34,7 +34,7 @@ There are multiple Weapon Effect options. I will outline each here.
 ---
 
 # Throwable Projectiles
-Throwable Projectiles (enabled by default) are defined in this mod as items that when used, spawn a projectile. They are throwable when they are added to the Throwable Projectiles config (projectile-items.json). There is an interactive menu in the mod settings that allows adding items too, either vanilla or modded. **Make sure to enter the right item_id or it will not work.** You can use the command **/itemID** to get an item's id in-game. Alternatively, you can use **/addProjectileItemID** to directly add a held item to the list. 
+Throwable Projectiles (enabled by default) are defined in this mod as items that when used, spawn a projectile. They are throwable when they are added to the Throwable Projectiles config (projectile-items.json). There is an interactive menu in the mod settings that allows adding items too, either vanilla or modded. **Make sure to enter the right item_id or it will not work.** You can use the command **/itemID** to get an item's id in-game. There is also a more detailed output with the command /itemInfo. Alternatively, you can use **/addProjectileItemID** to directly add a held item to the list. 
 
 Throwing an enabled "throwable projectile" will spawn the vanilla/modded projectile entity with the same position and velocity as if you are throwing any other VTE projectile. This allows you to use projectiles in an incredibly immersive way with all of the features of the mod ([Aim Assist](https://github.com/demistorm/VR-Throwing-Extensions/wiki#aim-assist) for instance)! 
 
@@ -113,6 +113,15 @@ Aim Assist uses an entity prioritization system. This does mean that sometimes t
 
 ## Blood Particles
 Blood particles (on by default) simply add more immersion and an easy way to tell when a mob has a weapon embedded in them. It has it's own config because it is purely clientside, the server has no say whether you see these particles or not. They can be disabled for anyone that doesn't think blood belongs in Minecraft, all other effects will continue working all the same.
+
+---
+
+## Conflicting Items
+Several vanilla items are incompatible with VTE due to how they are used. An easy example is the bow. In Vivecraft, you use the grip or trigger to pull the string and launch the arrow. If VTE allowed throwing bows willy nilly, there would be an exhaustive amount of reports about how players are accidentally throwing bows into spiders' heads, not firing arrows. Other items include the crossbow, which technically works as is but there is talk of roomscale features being added to it in the future, in which case that would not work anymore. Plus I doubt someone wants to send their ranged weapon flying *as* the ranged weapon. 
+
+However, in the spirit of the mod, it is possible (with default settings) to throw these disabled items. You need to be crouched (or in Vivecraft crouch mode), then hold the **place/use keybind**, and then with the throw the item should throw like any other non-disabled item. An extra step, but it's just to make sure. 
+
+In the Mod Compats menu inside of Extras, the override can be toggled so that it is flat-out impossible to throw disabled items if it becomes a problem. Currently there is no way to add items to the disabled list but that may change in the future. If a player finds a conflicting item that has not yet been disabled, please let Halfstorm know in #support [Discord](https://discord.gg/7uttzPbTGq) so that I may fix it.
 
 ---
 
