@@ -121,6 +121,20 @@ Several vanilla items are incompatible with VTE due to how they are used. An eas
 
 However, in the spirit of the mod, it is possible (with default settings) to throw these disabled items. You need to be crouched (or in Vivecraft crouch mode), then hold the **place/use keybind**, and then with the throw the item should throw like any other non-disabled item. An extra step, but it's just to make sure. 
 
+The current (as of 1.3.0) list of conflicting items:
+```
+Vanilla Items {
+   minecraft:bow
+   minecraft:crossbow
+}
+
+Modded Items {
+   vivecraft.item.climbclaws (Vivecraft's Climbing Claws)
+   vivecraft.item.jumpboots (Vivecraft's Jump Boots)
+}
+```
+*Brackets just because I think they work well here. Also been staring at too many .json configs*
+
 In the Mod Compats menu inside of Extras, the override can be toggled so that it is flat-out impossible to throw disabled items if it becomes a problem. Currently there is no way to add items to the disabled list but that may change in the future. If a player finds a conflicting item that has not yet been disabled, please let Halfstorm know in #support [Discord](https://discord.gg/7uttzPbTGq) so that I may fix it.
 
 ---
