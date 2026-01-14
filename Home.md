@@ -34,7 +34,7 @@ There are multiple Weapon Effect options. I will outline each here.
 ---
 
 # Throwable Projectiles
-Throwable Projectiles (enabled by default) are defined in this mod as items that when used, spawn a projectile. They are throwable when they are added to the Throwable Projectiles config (projectile-items.json). There is an interactive menu in the mod settings that allows adding items too, either vanilla or modded. **Make sure to enter the right item_id or it will not work.** You can use the command **/itemID** to get an item's id in-game. There is also a more detailed output with the command /itemInfo. Alternatively, you can use **/addProjectileItemID** to directly add a held item to the list. 
+Throwable Projectiles (enabled by default) are defined in this mod as items that when used, spawn a projectile. They are throwable when they are added to the Throwable Projectiles config (projectile-items.json). There is an interactive menu in the mod settings that allows adding items too, either vanilla or modded. **Make sure to enter the right item_id or it will not work.** You can use the command **/itemID** to get an item's id in-game. There is also a more detailed output with the command /itemInfo (1.21.1+). Alternatively, you can use **/addProjectileItemID** to directly add a held item to the list. 
 
 Throwing an enabled "throwable projectile" will spawn the vanilla/modded projectile entity with the same position and velocity as if you are throwing any other VTE projectile. This allows you to use projectiles in an incredibly immersive way with all of the features of the mod ([Aim Assist](https://github.com/demistorm/VR-Throwing-Extensions/wiki#aim-assist) for instance)! 
 
