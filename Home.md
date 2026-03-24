@@ -18,7 +18,7 @@ How to catch and throw!
 
 **Offhand**: Offhand throwing/catching (1.4.0+) works identically to the main hand. To use it, go into SteamVR's controller bindings, modded tab, and select whatever button/trigger you want to activate it and then have fun! (I personally unbound Vivecraft's teleport binding and then binded offhand throwing to that input)
 
-For details on rebinding these keybinds, refer to [Rebinding Controls]
+For details on rebinding these keybinds, refer to [Rebinding Controls](https://github.com/demistorm/VR-Throwing-Extensions/wiki#rebinding-controls).
 
 ---
 
