@@ -16,6 +16,10 @@ How to catch and throw!
 
 **Catching**: To catch a thrown item (or stack of items), reach towards it with an empty hand and simply hold your attack/destroy keybind. Like an opposite throw! In Multiplayer, other players can catch items too! Catching works for all thrown items except for [Throwable Projectiles](https://github.com/demistorm/VR-Throwing-Extensions/wiki#throwable-projectiles) and [TNT](https://github.com/demistorm/VR-Throwing-Extensions/wiki#throwable-tnt).
 
+**Offhand**: Offhand throwing/catching (1.4.0+) works identically to the main hand. To use it, go into SteamVR's controller bindings, modded tab, and select whatever button/trigger you want to activate it and then have fun! (I personally unbound Vivecraft's teleport binding and then binded offhand throwing to that input)
+
+For details on rebinding these keybinds, refer to [Rebinding Controls]
+
 ---
 
 # Weapon Effects
@@ -113,6 +117,15 @@ Aim Assist uses an entity prioritization system. This does mean that sometimes t
 
 ## Blood Particles
 Blood particles (on by default) simply add more immersion and an easy way to tell when a mob has a weapon embedded in them. It has it's own config because it is purely clientside, the server has no say whether you see these particles or not. They can be disabled for anyone that doesn't think blood belongs in Minecraft, all other effects will continue working all the same.
+
+---
+
+## Rebinding Controls
+Because most VR controllers don't have many buttons, default keybinds are kind of a pain. In most cases, Minecraft does not allow two actions to use the same keybinding. To avoid this, the mainhand throw/catch keys and throw stack/modifier keys don't set *any* default keybinding and instead use whatever key is set to attack/destroy and place/use respectively.
+
+To rebind, open up SteamVR's binding menu for Vivecraft, go to the modded tab, and bind the desired VTE inputs to whatever your heart desires. This **will not** work right away. *Then* you need to go to Minecraft's controls menu -> keybinds -> scroll towards the bottom, and pick a random keyboard key you don't use for that input. Once that is set in Minecraft's menu, your controller binding should be working! 
+
+This second step is necessary so that VTE can check that the bound key has changed and not to use the hardcoded defaults anymore. This is because VTE can't see SteamVR's bindings. 
 
 ---
 
