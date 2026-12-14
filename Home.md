@@ -1,7 +1,7 @@
 # VR Throwing Extensions Wiki
 *Note: My first time writing a wiki, I'm not sure what the best way to do this is but here goes. My apologies if it is overly verbose...*
 
-The goal of this mod is to add the ability to immersively drop and throw items in Vivecraft. But then it was discovered that throwing weapons is a lot of fun and then it branched out from there.
+The goal of this mod is to add the ability to immersively drop and throw items in Vivecraft. But then it was discovered that throwing weapons is a lot of fun and then it branched out from there with different weapon effects, flatscreen mode, and on and on.
 
 This wiki will be an overview of the mod's features and settings. Hope you find it helpful!
 
@@ -11,14 +11,19 @@ Any questions after reading? [Discord](https://discord.gg/7uttzPbTGq)
 
 # Basic Usage
 How to catch and throw!
-
+## VR
 **Throwing**: Simply hold your attack/destroy keybind, make a throwing motion, and release! Hold your place/use keybind at the same time to throw the whole stack.
 
 **Catching**: To catch a thrown item (or stack of items), reach towards it with an empty hand and simply hold your attack/destroy keybind. Like an opposite throw! In Multiplayer, other players can catch items too! Catching works for all thrown items except for [Throwable Projectiles](https://github.com/demistorm/VR-Throwing-Extensions/wiki#throwable-projectiles) and [TNT](https://github.com/demistorm/VR-Throwing-Extensions/wiki#throwable-tnt).
 
-**Offhand**: Offhand throwing/catching (1.4.0+) works identically to the main hand. To use it, go into SteamVR's controller bindings, modded tab, and select whatever button/trigger you want to activate it and then have fun! (I personally unbound Vivecraft's teleport binding and then binded offhand throwing to that input)
+**Offhand**: Offhand throwing/catching (1.4.0+) works identically to the main hand. To use it on Vivecraft, go into SteamVR's controller bindings, modded tab, and select whatever button/trigger you want to activate it and then have fun! (I personally unbound Vivecraft's teleport binding and then binded offhand throwing to that input)
 
 For details on rebinding these keybinds, refer to [Rebinding Controls](https://github.com/demistorm/VR-Throwing-Extensions/wiki#rebinding-controls).
+
+## Flatscreen
+To **throw**, hold the drop key (default "Q"), make an arc with the mouse, and release! The charge meter will turn white when the throw has enough force to throw. To **catch**, hold the drop key with an empty hotbar slot and viola!
+
+Not all VR features are available in Flatscreen mode (e.g. offhand throwing, TNT tossing), but most do! 
 
 ---
 
@@ -70,11 +75,11 @@ Important Note: **All of the default throwable projectiles in the config are dis
 ---
 
 # Placing Blocks
-It is off by default, but enabling the "Place Blocks on Throw" setting allows players to, well, throw blocks and if they hit another block, place them. This works for any kind of placeable block, be it a painting, door, crafting table, or dirt. It also honors directional blocks like wood. 
+It is off by default, but enabling the "Place Blocks on Throw" setting allows players to, well, throw blocks and if they hit another block, place them. This works for any kind of placeable block, be it a painting, door, crafting table, or dirt. It also honors directional blocks like wood. Water/lava/fish buckets are also able to be placed this way (1.4.1+)!
 
 The "Only Place Lights" option restricts placing blocks to only torches and lanterns. This provides a fun way to light up a cave without making it a royal pain just handing some cobblestone to your buddy. 
 
-The Crouch Behavior option works the same as with Throwable Projectiles but here however it defaults to INVERTED. That means that to place blocks on throw, the player must be crouched (either physically crouching or in crouch-mode via Vivecraft). It can become the default throw behavior by switching to NORMAL which means the player would need to crouch to throw the item in its generic form.
+The Crouch Behavior option works the same as with Throwable Projectiles but here however it defaults to INVERTED. That means that to place blocks on throw, the player must be crouched (either physically crouching or in crouch-mode via Vivecraft/Visor). It can become the default throw behavior by switching to NORMAL which means the player would need to crouch to throw the item in its generic form.
 
 ---
 
@@ -123,16 +128,18 @@ Blood particles (on by default) simply add more immersion and an easy way to tel
 ## Rebinding Controls
 Because most VR controllers don't have many buttons, default keybinds are kind of a pain. In most cases, Minecraft does not allow two actions to use the same keybinding. To avoid this, the mainhand throw/catch keys and throw stack/modifier keys don't set *any* default keybinding and instead use whatever key is set to attack/destroy and place/use respectively.
 
-To rebind, open up SteamVR's binding menu for Vivecraft, go to the modded tab, and bind the desired VTE inputs to whatever your heart desires. This **will not** work right away. *Then* you need to go to Minecraft's controls menu -> keybinds -> scroll towards the bottom, and pick a random keyboard key you don't use for that input. Once that is set in Minecraft's menu, your controller binding should be working! 
+**(Vivecraft)** To rebind, open up SteamVR's binding menu for Vivecraft, go to the modded tab, and bind the desired VTE inputs to whatever your heart desires. This **will not** work right away. *Then* you need to go to Minecraft's controls menu -> keybinds -> scroll towards the bottom, and pick a random keyboard key you don't use for that input. Once that is set in Minecraft's menu, your controller binding should be working! 
 
 This second step is necessary so that VTE can check that the bound key has changed and not to use the hardcoded defaults anymore. This is because VTE can't see SteamVR's bindings. 
+
+**(Visor)** Rebinding in Visor is similar. Minecraft's controls menu -> keybinds -> scroll towards the bottom, and pick a random keyboard key you don't use for the input you want to rebind. Then go to Visor's controls setting, create a new binding, then choose the VR controller key you want to use and the keyboard key you want it to simulate, pick the key you bound the VTE input to in MC keybinds, and viola, your binding should be operational! 
 
 ---
 
 ## Conflicting Items
 Several vanilla items are incompatible with VTE due to how they are used. An easy example is the bow. In Vivecraft, you use the grip or trigger to pull the string and launch the arrow. If VTE allowed throwing bows willy nilly, there would be an exhaustive amount of reports about how players are accidentally throwing bows into spiders' heads, not firing arrows. Other items include the crossbow, which technically works as is but there is talk of roomscale features being added to it in the future, in which case that would not work anymore. Plus I doubt someone wants to send their ranged weapon flying *as* the ranged weapon. 
 
-However, in the spirit of the mod, it is possible (with default settings) to throw these disabled items. You need to be crouched (or in Vivecraft crouch mode), then hold the **place/use keybind**, and then with the throw the item should throw like any other non-disabled item. An extra step, but it's just to make sure. 
+However, in the spirit of the mod, it is possible (with default settings) to throw these disabled items. You need to be crouched (or in Vivecraft/Visor crouch mode), then hold the **place/use keybind**, and then with the throw the item should throw like any other non-disabled item. An extra step, but it's just to make sure. 
 
 The current (as of 1.3.0) list of conflicting items:
 ```
