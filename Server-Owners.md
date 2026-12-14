@@ -16,8 +16,9 @@ Default mod config (vr-throwing-extensions.json):
   "throwableTNT": true,          // true or false
   "immersiveMCThrowables": true, // true or false
   "throwConflictingItems": true, // true or false
-  "crouchBehaviorProjectiles": "NORMAL",  // Accepted options are NORMAL and INVERTED
-  "crouchBehaviorPlaceBlocks": "INVERTED" // Accepted options are NORMAL and INVERTED
+  "crouchBehaviorProjectiles": "NORMAL",   // Accepted options are NORMAL and INVERTED
+  "crouchBehaviorPlaceBlocks": "INVERTED", // Accepted options are NORMAL and INVERTED
+  "thrownItemDamage": "ON" 		 // Accepted options are ON, WEAPONS_ONLY, and MOBS_ONLY
 }
 ```
 
